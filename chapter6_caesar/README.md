@@ -25,6 +25,8 @@ Shift 5 scores 30.93. The runner-up, shift 11, scores 287.26, and a lower score 
 ## Run
 
 ```bash
+python run_all.py                     # everything below, in order
+
 python run_exhibit_f.py               # solve the exhibit; writes to results/
 python -m unittest -v test_caesar     # 16 tests
 python validate_exhibit_f.py          # cast names, rare letters and reading errors
@@ -50,6 +52,7 @@ naive_scores == count-once scores (exact): True
 | `run_exhibit_f.py` | Solves Exhibit F |
 | `test_caesar.py` | 16 unit tests |
 | `validate_exhibit_f.py` | The Section 8.6 checks, including 1,000 trials at each error level (seed 7001) |
+| `run_all.py` | Runs the exhibit, tests, validation and experiment |
 | `experiment_8_7.py` | The Section 8.7 timing and accuracy experiment |
 | `exhibit_f.txt` | The ciphertext: 3 lines, 106 characters, 84 letters |
 | `cemc_frequencies.txt` | English letter percentages from CEMC (2022) |
@@ -63,13 +66,13 @@ method is timed 7 times per length, from ciphertext to plaintext. Median per mes
 
 | Letters | A | B | Naive B | A correct | B correct |
 |---:|---:|---:|---:|---:|---:|
-| 20 | 5.9 | 90.3 | 239.8 | 47 of 200 | 186 of 200 |
-| 200 | 62.1 | 148.0 | 1,770.2 | 157 of 200 | 200 of 200 |
-| 2,000 | 630.8 | 715.9 | 15,501.2 | 200 of 200 | 200 of 200 |
+| 20 | 4.3 | 65.6 | 172.9 | 47 of 200 | 186 of 200 |
+| 200 | 44.8 | 111.5 | 1,362.4 | 157 of 200 | 200 of 200 |
+| 2,000 | 467.0 | 547.0 | 12,873.2 | 200 of 200 | 200 of 200 |
 
 - A message counts as correct only if the true shift is the single answer.
-- The accuracy columns are the same on every machine. The timings are not: these come from a shared cloud
-  machine (`results/experiment_environment.txt`).
+- The accuracy columns are the same on every machine. The timings are not: these come from the
+  same laptop as Chapter One (`results/experiment_environment.txt`).
 - At 2,000 letters some passages overlap, because 200 of them are longer than the novel.
 - The script also checks that B and naive B give identical scores, and that A is right exactly when E is the only
   most frequent letter.

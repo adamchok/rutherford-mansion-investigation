@@ -11,7 +11,7 @@ Run every command from inside the chapter's folder. On some systems the command 
 | Three | [`chapter3_escape_route`](../chapter3_escape_route) | *To be added* | *To be added* |
 | Four | [`chapter4_maze`](../chapter4_maze) | *To be added* | *To be added* |
 | Five | [`chapter5_financial_web`](../chapter5_financial_web) | `maxflow.py`, `exhibit_e.py`, `test_maxflow.py`, `experiment.py` | `python exhibit_e.py`<br>`python -m unittest -v test_maxflow`<br>`python experiment.py` |
-| Six | [`chapter6_caesar`](../chapter6_caesar) | `caesar.py`, `inputs.py`, `run_exhibit_f.py`, `test_caesar.py`, `validate_exhibit_f.py`, `experiment_8_7.py` | `python run_exhibit_f.py`<br>`python -m unittest -v test_caesar`<br>`python validate_exhibit_f.py`<br>`python experiment_8_7.py` |
+| Six | [`chapter6_caesar`](../chapter6_caesar) | `caesar.py`, `inputs.py`, `run_exhibit_f.py`, `test_caesar.py`, `validate_exhibit_f.py`, `experiment_8_7.py` | `python run_exhibit_f.py`<br>`python -m unittest -v test_caesar`<br>`python validate_exhibit_f.py`<br>`python experiment_8_7.py`<br>or all four: `python run_all.py` |
 
 ## Requirements
 
