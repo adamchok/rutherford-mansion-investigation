@@ -1,0 +1,19 @@
+1. Cross-check against the cast list
+   first line 'Gjsofrns': 3 names of length 8 tested (Benjamin, Sinclair, Fletcher), matches = [('Benjamin', 5)]
+   signature 'Anhytw': 5 names of length 6 tested (Victor, Morgan, Carter, Dawson, Jordan), matches = [('Victor', 5)]
+
+2. Approach A (most-frequent letter) against Approach B (chi-squared)
+   'D edg grj fdq uxq.': A = 25, B = [3]
+   'Gjsofrns,': A = 5, B = [5]
+
+3. Rare-letter check: ranking with the J term removed from every score
+   best = shift 5 (26.79), runner-up = shift 24 (205.98)
+
+4. Copying errors (seed 7001, 1000 trials per row)
+    1 letter  changed: shift 5 returned in 1000/1000, smallest gap 182.05, median gap 254.64
+    2 letters changed: shift 5 returned in 1000/1000, smallest gap 160.71, median gap 248.75
+    5 letters changed: shift 5 returned in 1000/1000, smallest gap 109.39, median gap 231.39
+   10 letters changed: shift 5 returned in 1000/1000, smallest gap 32.76, median gap 204.61
+   20 letters changed: shift 5 returned in 975/1000, smallest gap 0.69, median gap 150.34
+   30 letters changed: shift 5 returned in 857/1000, smallest gap 0.89, median gap 112.12
+   40 letters changed: shift 5 returned in 639/1000, smallest gap 0.07, median gap 77.09

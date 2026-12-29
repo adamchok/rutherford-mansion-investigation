@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Exhibit F must keep its exact bytes (no newline after the last line).
+chapter6_caesar/exhibit_f.txt -text
+chapter6_caesar/results/exhibit_f_plaintext.txt -text

@@ -1,0 +1,11 @@
+location_a,location_b,seconds
+Master Bath,Bedroom,1
+Bedroom,Stairs,2
+Bedroom,Library,4
+Stairs,Hall,2
+Hall,Kitchen,1
+Hall,Library,3
+Hall,Gate,8
+Kitchen,Gate,12
+Library,Passage,2
+Passage,Gate,2
