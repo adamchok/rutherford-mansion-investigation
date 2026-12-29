@@ -28,6 +28,7 @@ Shift 5 scores 30.93. The runner-up, shift 11, scores 287.26, and a lower score 
 python run_exhibit_f.py               # solve the exhibit; writes to results/
 python -m unittest -v test_caesar     # 16 tests
 python validate_exhibit_f.py          # cast names, rare letters and reading errors
+python experiment_8_7.py             # timing and accuracy, under a minute; overwrites its results
 ```
 
 Expected summary:
@@ -49,11 +50,29 @@ naive_scores == count-once scores (exact): True
 | `run_exhibit_f.py` | Solves Exhibit F |
 | `test_caesar.py` | 16 unit tests |
 | `validate_exhibit_f.py` | The Section 8.6 checks, including 1,000 trials at each error level (seed 7001) |
+| `experiment_8_7.py` | The Section 8.7 timing and accuracy experiment |
 | `exhibit_f.txt` | The ciphertext: 3 lines, 106 characters, 84 letters |
 | `cemc_frequencies.txt` | English letter percentages from CEMC (2022) |
-| `results/` | All 26 scores, the plaintext, the validation output and the environment |
+| `persuasion.txt` | The novel without the Project Gutenberg header and licence |
+| `results/` | Scores, plaintext, validation output, experiment data and environments |
 
-**To add:** `experiment_8_7.py`, its raw timings and the 600 passages from *Persuasion*, which produced Table 8.4.
+## Timing experiment (Section 8.7)
+
+`experiment_8_7.py` encrypts 200 passages of *Persuasion* at each length with random shifts (seed 7001). Each
+method is timed 7 times per length, from ciphertext to plaintext. Median per message, in microseconds:
+
+| Letters | A | B | Naive B | A correct | B correct |
+|---:|---:|---:|---:|---:|---:|
+| 20 | 5.9 | 90.3 | 239.8 | 47 of 200 | 186 of 200 |
+| 200 | 62.1 | 148.0 | 1,770.2 | 157 of 200 | 200 of 200 |
+| 2,000 | 630.8 | 715.9 | 15,501.2 | 200 of 200 | 200 of 200 |
+
+- A message counts as correct only if the true shift is the single answer.
+- The accuracy columns are the same on every machine. The timings are not: these come from a shared cloud
+  machine (`results/experiment_environment.txt`).
+- At 2,000 letters some passages overlap, because 200 of them are longer than the novel.
+- The script also checks that B and naive B give identical scores, and that A is right exactly when E is the only
+  most frequent letter.
 
 <details>
 <summary>Using the module from another script</summary>

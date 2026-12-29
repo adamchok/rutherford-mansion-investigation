@@ -1,0 +1,4 @@
+letters,mean_characters,A_median_us,B_median_us,B_naive_median_us,A_correct,A_ties,A_wrong,B_correct,B_ties,B_wrong,B_largest_gap_when_wrong,B_smallest_gap_when_correct
+20,24.7,5.9,90.3,239.8,47,71,82,186,0,14,20.12,1.08
+200,253.0,62.1,148.0,1770.2,157,12,31,200,0,0,,314.61
+2000,2535.2,630.8,715.9,15501.2,200,0,0,200,0,0,,5011.33

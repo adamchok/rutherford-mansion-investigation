@@ -75,7 +75,7 @@ If the tenth mechanism means F(9) = 34: 705058
 | [Three](chapter3_escape_route) | To be added | – | To be added | Exhibit data only |
 | [Four](chapter4_maze) | To be added | – | To be added | Exhibit data only |
 | [Five](chapter5_financial_web) | `maxflow.py`, `exhibit_e.py`, `experiment.py` | 12 | Recorded medians | Raw timings to be added |
-| [Six](chapter6_caesar) | `caesar.py`, `inputs.py`, `run_exhibit_f.py`, `validate_exhibit_f.py` | 16 | [`results/`](chapter6_caesar/results) | Timing experiment to be added |
+| [Six](chapter6_caesar) | `caesar.py`, `inputs.py`, `run_exhibit_f.py`, `validate_exhibit_f.py`, `experiment_8_7.py` | 16 | [`results/`](chapter6_caesar/results) | Complete |
 
 Adding a missing chapter? Follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -132,6 +132,7 @@ Every chapter folder has its own README with the problem, the method, the comman
 - The story and exhibits come from the WOA7001 group project brief, Universiti Malaya. The brief itself is not redistributed here.
 - Published Fibonacci values: N. J. A. Sloane, [OEIS A000045](https://oeis.org/A000045/b000045.txt).
 - English letter frequencies: [CEMC, University of Waterloo (2022)](https://cemc.uwaterloo.ca/sites/default/files/documents/2024/Grade6_20220330_Cryptography.html).
-- AI assistance: Claude wrote the code for Chapter One and helped to organise and document this repository. The report's Appendix A holds the group's AI use log.
+- Test messages for Chapter Six: Jane Austen, *Persuasion* (1818), from [Project Gutenberg](https://www.gutenberg.org/ebooks/105); in the public domain in the United States.
+- AI assistance: Claude wrote the code for Chapter One and the timing experiment for Chapter Six, and helped to organise and document this repository. The report's Appendix A holds the group's AI use log.
 
 This is assessed coursework. Please do not submit it, or parts of it, as your own.
