@@ -53,7 +53,7 @@ naive_scores == count-once scores (exact): True
 | `cemc_frequencies.txt` | English letter percentages from CEMC (2022) |
 | `results/` | All 26 scores, the plaintext, the validation output and the environment |
 
-**To add:** `experiment_8_7.py` and its raw timings, which produced Table 8.4.
+**To add:** `experiment_8_7.py`, its raw timings and the 600 passages from *Persuasion*, which produced Table 8.4.
 
 <details>
 <summary>Using the module from another script</summary>

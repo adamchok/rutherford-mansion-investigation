@@ -1,0 +1,11 @@
+digraph {
+  rankdir=LR; bgcolor="#ffffff"; pad=0.3; nodesep=0.45; ranksep=0.9;
+  node [shape=box style="rounded,filled" fillcolor="#eaf1fb" color="#3b6ea5" fontname="Arial" fontsize=13 margin="0.18,0.1"];
+  edge [color="#667788" fontname="Arial" fontsize=11 fontcolor="#445566"];
+  A [label="Exhibit A\nVault code"]; B [label="Exhibit B\nCamera C7"]; C [label="Exhibit C\nEscape routes"];
+  D [label="Exhibit D\nCellar maze"]; E [label="Exhibit E\nShare transfers"]; F [label="Exhibit F\nEncrypted note"];
+  G [label="Final\ndeduction" fillcolor="#1f3a5f" fontcolor="#ffffff" color="#1f3a5f"];
+  A -> D [label="map inside the vault"]; A -> E [label="envelope inside the vault"];
+  B -> C [label="how did they leave?"]; C -> D [label="western branch"]; D -> F [label="found near the route"];
+  E -> G; F -> G; B -> G; C -> G;
+}

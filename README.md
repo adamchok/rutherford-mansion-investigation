@@ -37,18 +37,9 @@ checks the chosen one. The full premise is in [the case brief](docs/case-brief.m
 
 ## How the exhibits connect
 
-```mermaid
-flowchart LR
-    A[Exhibit A<br/>Vault code] -->|map| D[Exhibit D<br/>Cellar maze]
-    A -->|envelope| E[Exhibit E<br/>Share transfers]
-    B[Exhibit B<br/>Camera C7] -->|how did they leave?| C[Exhibit C<br/>Escape routes]
-    C -->|western branch| D
-    D -->|found near the route| F[Exhibit F<br/>Encrypted note]
-    E --> G{{Final deduction}}
-    F --> G
-    B --> G
-    C --> G
-```
+<p align="center">
+  <img src="docs/images/exhibits.svg" width="100%" alt="The vault in Exhibit A leads to the maze in D and the transfers in E. The footage in B raises the escape routes in C, whose western branch leads to D. The note in F was found near the route in D. B, C, E and F feed the final deduction.">
+</p>
 
 ## Quick start
 
@@ -98,6 +89,7 @@ rutherford-mansion-investigation/
 ├── run_tests.py                runs every chapter's tests
 ├── docs/
 │   ├── case-brief.md           the story and the six questions
+│   ├── images/
 │   ├── appendix-c-source-code.md
 │   ├── appendix-d-raw-results.md
 │   └── appendix-e-test-data.md
