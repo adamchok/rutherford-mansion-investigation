@@ -17,7 +17,7 @@ def load_frequencies(path):
 
     raw   : list of 26 percentages in A..Z order, exactly as typed in the file
     total : sum of raw (the report states 100.3)
-    p     : raw[i] / total, so the 26 proportions sum to 1 (Section 8.4);
+    p     : raw[i] / total, so the 26 proportions sum to 1 (Section 8.3);
             this is the p[0..25] that Figure 8.1 takes as input
 
     File format: lines starting with '#' and blank lines are ignored;

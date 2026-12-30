@@ -41,7 +41,7 @@ The original [Google Colab notebook](https://colab.research.google.com/drive/1uZ
 These four Python files were copied from the notebook's code cells. All 12 tests pass, and the flow values and
 augmentation counts match the notebook's recorded output. The notebook's saved timings come from an earlier run on Google Colab.
 
-## Timing experiment (Section 7.7)
+## Timing experiment (Section 7.4)
 
 Median of 5 runs, in milliseconds, with capacities from 1 to 20:
 

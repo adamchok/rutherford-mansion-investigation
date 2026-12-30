@@ -28,7 +28,7 @@ python -m unittest -v test_escape_route    # 5 tests
 
 `escape_route.py` checks itself as it runs and stops if a check fails. It overwrites `results/`.
 
-## Timing experiment (Section 5.7)
+## Timing experiment (Section 5.4)
 
 Median of 25 calls, in milliseconds: 5 random graphs (seeds 7001–7005), 5 runs each. Every call was verified.
 

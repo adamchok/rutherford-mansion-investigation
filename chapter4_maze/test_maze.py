@@ -1,4 +1,4 @@
-"""Checks from Section 6.6 of the report. Run: python -m unittest -v test_maze"""
+"""Checks from Section 6.4 of the report. Run: python -m unittest -v test_maze"""
 import importlib
 import os
 import unittest

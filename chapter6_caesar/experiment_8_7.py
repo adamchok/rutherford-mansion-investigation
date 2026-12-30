@@ -1,4 +1,4 @@
-"""Section 8.7 timing and accuracy experiment.
+"""Section 8.4 timing and accuracy experiment.
 
 Encrypts 200 passages of Austen's Persuasion at each of 20, 200 and 2,000
 letters with random Caesar shifts, then compares three methods, each timed
@@ -14,7 +14,7 @@ so the accuracy results are the same on every machine. The timings are not.
 
 Writes to results/:
   experiment_raw.csv          every timed run
-  experiment_summary.csv      the figures in Table 8.4
+  experiment_summary.csv      the figures in Table 8.2
   experiment_messages.csv     all 600 messages, true shifts and answers
   experiment_environment.txt  machine, Python version and settings
 """
@@ -113,7 +113,7 @@ def check_and_judge(plain, k, C, p):
     ans_n, _ = approach_b_naive(C, p)
     assert decrypt(C, k) == plain
     assert naive_scores(C, p) == r.scores and sorted(r.T) == ans_n
-    # Theory (Section 8.2.1): A is right exactly when E is the only top letter.
+    # Theory (Section 8.2): A is right exactly when E is the only top letter.
     cnt, _ = count_letters(plain)
     e_is_only_top = cnt[E_INDEX] == max(cnt) and cnt.count(max(cnt)) == 1
     assert (ans_a == [k]) == e_is_only_top

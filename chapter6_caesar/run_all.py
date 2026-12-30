@@ -1,7 +1,7 @@
 """Run everything for Chapter Six in order: python run_all.py
 
 Solves Exhibit F, runs the unit tests and validation checks, then runs the
-Section 8.7 experiment. Each step rewrites its own files in results/.
+Section 8.4 experiment. Each step rewrites its own files in results/.
 """
 import os
 import subprocess

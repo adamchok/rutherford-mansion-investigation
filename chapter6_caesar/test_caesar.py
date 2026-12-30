@@ -1,4 +1,4 @@
-"""Section 8.6 tests for caesar.py (Figure 8.1, Approach B).
+"""Section 8.4 tests for caesar.py (Figure 8.1, Approach B).
 
 Run from this folder:
     python -m unittest -v test_caesar
@@ -74,7 +74,7 @@ class TestScore(unittest.TestCase):
         self.assertAlmostEqual(score([ell * x for x in P], ell, P), 0.0, places=9)
 
     def test_hand_trace_step5(self):
-        # "D edg grj fdq uxq." with k = 3, l = 13 (worked trace in 8.6)
+        # "D edg grj fdq uxq." with k = 3, l = 13 (worked trace in Appendix F.6)
         cnt, ell = count_letters("D edg grj fdq uxq.")
         o = [cnt[(x + 3) % 26] for x in range(26)]
         terms = [(o[i] - ell * P[i]) ** 2 / (ell * P[i]) for i in range(26)]

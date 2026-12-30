@@ -1,4 +1,4 @@
-"""Section 6.7 timing and quality experiment for the maze searches.
+"""Section 6.4 timing and quality experiment for the maze searches.
 
 Times DFS, BFS, Dijkstra and A* on Exhibit D and on three larger mazes. Each
 maze is made by a recursive backtracker, and then 5% of the remaining walls

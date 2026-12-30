@@ -1,4 +1,4 @@
-"""Section 3.6 tests for vault.py (Figure 3.1).
+"""Section 3.4 tests for vault.py (Figure 3.1).
 
 Run from this folder:
     python -m unittest -v test_vault

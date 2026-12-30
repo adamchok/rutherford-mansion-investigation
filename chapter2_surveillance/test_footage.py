@@ -1,4 +1,4 @@
-"""The six cases in Table 4.3, for both approaches, and a random check.
+"""The six cases in Table F.2, for both approaches, and a random check.
 
 Run: python -m unittest -v test_footage
 """

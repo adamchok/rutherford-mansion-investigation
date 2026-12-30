@@ -1,4 +1,4 @@
-"""Section 3.7 timing experiment for vault.py.
+"""Section 3.4 timing experiment for vault.py.
 
 Run from this folder:
     python time_vault.py

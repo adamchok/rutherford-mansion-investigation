@@ -18,13 +18,13 @@
 
 ```bash
 python chapter2_approaches_implementation.py   # solve the exhibit with both approaches
-python -m unittest -v test_footage             # the six cases in Table 4.3, and 500 random arrays
+python -m unittest -v test_footage             # the six cases in Table F.2, and 500 random arrays
 python chapter2_compare_algorithms.py          # timing experiment, a few seconds; overwrites results/
 ```
 
 `chapter2_Linear_Scan_Validation.py` is the original check of the linear scan.
 
-## Timing experiment (Section 4.7)
+## Timing experiment (Section 4.4)
 
 Median of 5 runs, in milliseconds. Both approaches use the same random arrays (seed 35).
 

@@ -51,15 +51,15 @@ naive_scores == count-once scores (exact): True
 | `inputs.py` | Reads and checks the ciphertext and letter frequencies |
 | `run_exhibit_f.py` | Solves Exhibit F |
 | `test_caesar.py` | 16 unit tests |
-| `validate_exhibit_f.py` | The Section 8.6 checks, including 1,000 trials at each error level (seed 7001) |
+| `validate_exhibit_f.py` | The Section 8.4 checks, including 1,000 trials at each error level (seed 7001) |
 | `run_all.py` | Runs the exhibit, tests, validation and experiment |
-| `experiment_8_7.py` | The Section 8.7 timing and accuracy experiment |
+| `experiment_8_7.py` | The Section 8.4 timing and accuracy experiment |
 | `exhibit_f.txt` | The ciphertext: 3 lines, 106 characters, 84 letters |
 | `cemc_frequencies.txt` | English letter percentages from CEMC (2022) |
 | `persuasion.txt` | The novel without the Project Gutenberg header and licence |
 | `results/` | Scores, plaintext, validation output, experiment data and environments |
 
-## Timing experiment (Section 8.7)
+## Timing experiment (Section 8.4)
 
 `experiment_8_7.py` encrypts 200 passages of *Persuasion* at each length with random shifts (seed 7001). Each
 method is timed 7 times per length, from ciphertext to plaintext. Median per message, in microseconds:

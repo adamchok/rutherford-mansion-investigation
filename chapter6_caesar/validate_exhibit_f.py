@@ -1,7 +1,7 @@
-"""Section 8.6 evidence checks on Exhibit F that go beyond the unit tests.
+"""Section 8.4 evidence checks on Exhibit F that go beyond the unit tests.
 
   1. Cast-list cross-check: first line and signature against the cast list.
-  2. Approach A on the 8.2.1 counterexample and on Exhibit F.
+  2. Approach A on the Section 8.2 counterexample and on Exhibit F.
   3. Rare-letter check: does the ranking change without the J term?
   4. Copying errors: change 1 to 40 of the 84 letters at random (fixed seed)
      and record how often Approach B still returns shift 5.
@@ -28,7 +28,7 @@ CAST = ["Victor", "Rutherford", "Eleanor", "Watts", "Anna", "John", "Avery", "Mo
 
 
 def match_cast_names(word, names):
-    """Cross-check (Section 8.6): names of the same length whose letter pairs all give one shift."""
+    """Cross-check (Section 8.4): names of the same length whose letter pairs all give one shift."""
     matches = []
     for name in names:
         if len(name) != len(word):
@@ -40,7 +40,7 @@ def match_cast_names(word, names):
 
 
 def most_frequent_letter(text):
-    """Approach A (Section 8.2.1): the top ciphertext letter is taken to be E. None on a tie."""
+    """Approach A (Section 8.2): the top ciphertext letter is taken to be E. None on a tie."""
     cnt, _ = count_letters(text)
     top = max(cnt)
     if cnt.count(top) > 1:

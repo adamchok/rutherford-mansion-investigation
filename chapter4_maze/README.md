@@ -44,14 +44,14 @@ Each script prints the cells examined, the number of moves, the examined order a
 | File | Purpose |
 |---|---|
 | `BFS.py`, `DFS.py`, `Dijkstra.py`, `A-star.py` | One self-contained search each |
-| `test_maze.py` | The Section 6.6 checks, including all 1,568 routes that never repeat a cell |
-| `experiment_6_7.py` | The Section 6.7 timing and quality experiment |
+| `test_maze.py` | The Section 6.4 checks, including all 1,568 routes that never repeat a cell |
+| `experiment_6_7.py` | The Section 6.4 timing and quality experiment |
 | `exhibit_d.txt` | The 21 × 31 map: `#` is a wall, `.` is open floor, S = (1, 29) and E = (19, 1) |
 | `results/` | The full output of each search, raw timings, summary and environment |
 
 Coordinates are (row, column) from (0, 0) in the upper-left corner. Neighbours are examined up, right, down, left.
 
-## Timing experiment (Section 6.7)
+## Timing experiment (Section 6.4)
 
 `experiment_6_7.py` times every search on Exhibit D and on three generated mazes (seeds 11, 22 and 33). Median of
 5 runs, in milliseconds:

@@ -1,16 +1,16 @@
 """Approach B for Chapter Six (Exhibit F): count-once brute-force search over all
 26 Caesar shifts with chi-squared scoring, plus the naive reference version.
 
-Implements Figure 8.1 of the WOA7001 Group 3 report, Section 8.4.
+Implements Figure 8.1 of the WOA7001 Group 3 report, Section 8.3.
 Comments of the form "Fig 8.1 <PROCEDURE> line N" point to the pseudocode.
 Python 3, standard library only. No file reading and no printing here, so the
-8.6 tests and the 8.7 timing experiment can import these functions directly.
+tests and the timing experiment in Section 8.4 can import these functions directly.
 """
 
 from dataclasses import dataclass
 
 SIGMA = 26       # alphabet size sigma; Figure 8.1 writes 26 for sigma
-EPSILON = 1e-9   # tie tolerance epsilon used in the report (Section 8.4)
+EPSILON = 1e-9   # tie tolerance epsilon used in the report (Section 8.3)
 
 
 @dataclass
@@ -39,7 +39,7 @@ def decrypt(C, k):
     Every other character (space, punctuation, line break, digit, accented
     letter) is copied through unchanged.
     """
-    out = []                                   # growable array (Section 8.4 assumption)
+    out = []                                   # growable array (Section 8.3 assumption)
     for ch in C:                               # Fig 8.1 DECRYPT line 1: each character, in order
         if "A" <= ch <= "Z":                   # line 2: a letter, upper case
             y = ord(ch) - ord("A")             #   its position y, A = 0

@@ -1,4 +1,4 @@
-"""Run Approach B (Figure 8.1) on Exhibit F and save the results for Section 8.5.
+"""Run Approach B (Figure 8.1) on Exhibit F and save the results for Section 8.4.
 
 Usage (from the folder that holds this file):
     python run_exhibit_f.py
@@ -66,7 +66,7 @@ def main():
     for rank, k in enumerate(order, start=1):
         print(f" {rank:>4} {k:>5} {r.scores[k]:>13.4f}   {decrypt(C, k).split(chr(10))[0]}")
 
-    # Rare-letter check (Section 8.2.2): the winner's per-letter terms
+    # Rare-letter check (Section 8.2): the winner's per-letter terms
     o = [cnt[(x + r.k1) % 26] for x in range(26)]
     terms = [(o[i] - ell * p[i]) ** 2 / (ell * p[i]) for i in range(26)]
     print(f"\nWinning reading (k1 = {r.k1}) per-letter terms, largest first:")
