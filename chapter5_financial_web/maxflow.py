@@ -1,7 +1,8 @@
 """Maximum-flow algorithms for Chapter Five (The Financial Web).
 
-Three methods share one residual-graph representation:
+Four methods share one residual-graph representation:
   * naive_greedy       - push along any s-t path, never undo (no backward edges)
+  * greedy_bfs         - the same, but it picks the shortest path each time
   * ford_fulkerson_dfs - augmenting paths found by DFS in the residual graph
   * edmonds_karp       - augmenting paths found by BFS (shortest in edges)
 
@@ -154,6 +155,12 @@ def naive_greedy(n, edges, s, t, trace=None):
     return _run(n, edges, s, t,
                 lambda g, a, b: _dfs_path(g, a, b, forward_only=True),
                 False, trace)
+
+
+def greedy_bfs(n, edges, s, t, trace=None):
+    # Without undo, the backward edges keep a residual capacity of 0,
+    # so BFS never uses them.
+    return _run(n, edges, s, t, _bfs_path, False, trace)
 
 
 # ---------------------------------------------------------------- checks
