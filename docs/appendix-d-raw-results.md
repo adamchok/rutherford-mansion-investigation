@@ -2,14 +2,19 @@
 
 [Back to the main page](../README.md)
 
-| Chapter | Raw results | Environment | Random seeds |
-|---|---|---|---|
-| One | [`timing_main_raw.csv`](../chapter1_vault/results/timing_main_raw.csv), [`timing_large_raw.csv`](../chapter1_vault/results/timing_large_raw.csv) | Intel Core Ultra 5 225H, 32 GB RAM, Windows 11, Python 3.14.3 | None; the inputs are fixed |
-| Two | *To be added* | *To be added* | *To be added* |
-| Three | *To be added* | *To be added* | 7001–7005 |
-| Four | *To be added* | *To be added* | 11, 22 and 33 |
-| Five | [Medians recorded in the Colab notebook](../chapter5_financial_web/results/colab_recorded_medians.csv); every repetition *to be added* | Google Colab, Linux, Python 3.13.18, networkx 3.7 | 5250, 6000 and 9000 |
-| Six | [`exhibit_f_scores.csv`](../chapter6_caesar/results/exhibit_f_scores.csv), [`validation.txt`](../chapter6_caesar/results/validation.txt)<br>Section 8.7: [`experiment_raw.csv`](../chapter6_caesar/results/experiment_raw.csv), [`experiment_summary.csv`](../chapter6_caesar/results/experiment_summary.csv), [`experiment_messages.csv`](../chapter6_caesar/results/experiment_messages.csv) | Same laptop as Chapter One: [`environment.txt`](../chapter6_caesar/results/environment.txt), [`experiment_environment.txt`](../chapter6_caesar/results/experiment_environment.txt) | 7001 |
+All timings come from one laptop: Intel Core Ultra 5 225H, 32 GB RAM, Windows 11, Python 3.14.3. Each `results/`
+folder also records its environment.
+
+| Chapter | Raw results | Random seeds |
+|---|---|---|
+| One | [`timing_main_raw.csv`](../chapter1_vault/results/timing_main_raw.csv), [`timing_large_raw.csv`](../chapter1_vault/results/timing_large_raw.csv) | None; the inputs are fixed |
+| Two | [`raw_timings.csv`](../chapter2_surveillance/results/raw_timings.csv), [`results.csv`](../chapter2_surveillance/results/results.csv) | 35 |
+| Three | [`raw_timings.csv`](../chapter3_escape_route/results/raw_timings.csv), [`summary.csv`](../chapter3_escape_route/results/summary.csv) | 7001–7005 |
+| Four | [`raw_timings.csv`](../chapter4_maze/results/raw_timings.csv), [`summary.csv`](../chapter4_maze/results/summary.csv), and the [full output of each search](../chapter4_maze/results) | 11, 22 and 33 |
+| Five | [`raw_results.csv`](../chapter5_financial_web/results/raw_results.csv) | 5250, 6000 and 9000 |
+| Six | [`experiment_raw.csv`](../chapter6_caesar/results/experiment_raw.csv), [`experiment_summary.csv`](../chapter6_caesar/results/experiment_summary.csv), [`experiment_messages.csv`](../chapter6_caesar/results/experiment_messages.csv), [`exhibit_f_scores.csv`](../chapter6_caesar/results/exhibit_f_scores.csv), [`validation.txt`](../chapter6_caesar/results/validation.txt) | 7001 |
+
+The medians for Chapters Two to Six are in each chapter's README.
 
 ## Chapter One
 

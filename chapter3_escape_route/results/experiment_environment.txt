@@ -1,0 +1,5 @@
+Script: escape_route.py
+Python 3.14.3 (CPython)
+Platform: Windows-11-10.0.26300-SP0
+Processor: Intel64 Family 6 Model 197 Stepping 2, GenuineIntel
+Logical CPUs: 14

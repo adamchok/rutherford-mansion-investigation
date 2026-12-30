@@ -1,2 +1,2 @@
-# Chapters One and Six need only the Python standard library.
+# Everything else uses only the Python standard library.
 networkx>=3.0    # Chapter Five: independent check of the maximum flow

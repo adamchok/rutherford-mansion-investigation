@@ -1,0 +1,23 @@
+{
+  "runtime": "CPython",
+  "python": "3.14.3",
+  "system": "Windows",
+  "kernel": "11",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "timer": "time.perf_counter_ns",
+  "repeats": 5,
+  "seeds": [
+    7001,
+    7002,
+    7003,
+    7004,
+    7005
+  ],
+  "vertices": [
+    100,
+    500,
+    1000
+  ],
+  "edges_per_vertex_ratio": 3
+}

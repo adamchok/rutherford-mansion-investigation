@@ -47,7 +47,7 @@ checks the chosen one. The full premise is in [the case brief](docs/case-brief.m
 git clone https://github.com/adamchok/rutherford-mansion-investigation.git
 cd rutherford-mansion-investigation
 pip install -r requirements.txt    # only Chapter Five needs a package
-python run_tests.py                # every available unit test
+python run_tests.py                # all 56 unit tests
 ```
 
 Then solve an exhibit. **Run each script from inside its own folder:**
@@ -68,16 +68,16 @@ If the tenth mechanism means F(9) = 34: 705058
 
 ## Chapters
 
-| Chapter | Code | Tests | Raw results | Status |
-|---|---|---|---|---|
-| [One](chapter1_vault) | `vault.py`, `run_exhibit_a.py`, `time_vault.py` | 11 | [`results/`](chapter1_vault/results) | Complete |
-| [Two](chapter2_surveillance) | To be added | – | To be added | Exhibit data only |
-| [Three](chapter3_escape_route) | To be added | – | To be added | Exhibit data only |
-| [Four](chapter4_maze) | To be added | – | To be added | Exhibit data only |
-| [Five](chapter5_financial_web) | `maxflow.py`, `exhibit_e.py`, `experiment.py` | 12 | Recorded medians | Raw timings to be added |
-| [Six](chapter6_caesar) | `caesar.py`, `inputs.py`, `run_exhibit_f.py`, `validate_exhibit_f.py`, `experiment_8_7.py` | 16 | [`results/`](chapter6_caesar/results) | Complete |
+| Chapter | Code | Tests | Raw results |
+|---|---|---:|---|
+| [One](chapter1_vault) | `vault.py`, `run_exhibit_a.py`, `time_vault.py` | 11 | [`results/`](chapter1_vault/results) |
+| [Two](chapter2_surveillance) | `chapter2_approaches_implementation.py`, `chapter2_compare_algorithms.py` | 3 | [`results/`](chapter2_surveillance/results) |
+| [Three](chapter3_escape_route) | `escape_route.py`, `Chapter_3.ipynb` | 5 | [`results/`](chapter3_escape_route/results) |
+| [Four](chapter4_maze) | `BFS.py`, `DFS.py`, `Dijkstra.py`, `A-star.py`, `experiment_6_7.py` | 9 | [`results/`](chapter4_maze/results) |
+| [Five](chapter5_financial_web) | `maxflow.py`, `exhibit_e.py`, `experiment.py` | 12 | [`results/`](chapter5_financial_web/results) |
+| [Six](chapter6_caesar) | `caesar.py`, `inputs.py`, `run_exhibit_f.py`, `validate_exhibit_f.py`, `experiment_8_7.py` | 16 | [`results/`](chapter6_caesar/results) |
 
-Adding a missing chapter? Follow [CONTRIBUTING.md](CONTRIBUTING.md).
+To change a chapter, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Project structure
 
@@ -87,6 +87,7 @@ rutherford-mansion-investigation/
 ├── CONTRIBUTING.md             how to add or update a chapter
 ├── requirements.txt
 ├── run_tests.py                runs every chapter's tests
+├── run_experiments.py          repeats every timing experiment
 ├── docs/
 │   ├── case-brief.md           the story and the six questions
 │   ├── images/
@@ -114,8 +115,8 @@ Every chapter folder has its own README with the problem, the method, the comman
 ## Reproducibility
 
 - **Answers and tests are deterministic.** Random inputs use fixed seeds, listed in [Appendix D](docs/appendix-d-raw-results.md).
-- **Timings are not.** They depend on the machine, so compare them only within one run.
-- **Timing scripts overwrite `results/`.** Copy that folder first if you want to keep the reported numbers.
+- **Timings are not.** All six experiments ran on one laptop: Intel Core Ultra 5 225H, 32 GB RAM, Windows 11, Python 3.14.3. Yours will differ.
+- **To repeat them,** use `python run_experiments.py`. It overwrites the timings in every `results/` folder.
 
 ## Team
 
@@ -133,6 +134,6 @@ Every chapter folder has its own README with the problem, the method, the comman
 - Published Fibonacci values: N. J. A. Sloane, [OEIS A000045](https://oeis.org/A000045/b000045.txt).
 - English letter frequencies: [CEMC, University of Waterloo (2022)](https://cemc.uwaterloo.ca/sites/default/files/documents/2024/Grade6_20220330_Cryptography.html).
 - Test messages for Chapter Six: Jane Austen, *Persuasion* (1818), from [Project Gutenberg](https://www.gutenberg.org/ebooks/105); in the public domain in the United States.
-- AI assistance: Claude wrote the code for Chapter One and the timing experiment for Chapter Six, and helped to organise and document this repository. The report's Appendix A holds the group's AI use log.
+- AI assistance: Claude wrote the code for Chapter One, the timing experiments for Chapters Four and Six and some of the tests, and helped to organise and document this repository. The report's Appendix A holds the group's AI use log.
 
 This is assessed coursework. Please do not submit it, or parts of it, as your own.

@@ -36,10 +36,19 @@ The original [Google Colab notebook](https://colab.research.google.com/drive/1uZ
 | `exhibit_e.py` | The Exhibit E data and the report output |
 | `test_maxflow.py` | Boundary cases, the greedy counterexample and 300 random networks |
 | `experiment.py` | Timing experiment: 5 repetitions with fixed seeds |
-| `results/colab_recorded_medians.csv` | Medians printed in the shared notebook |
+| `results/` | Raw timings of every run, and the environment |
 
 These four Python files were copied from the notebook's code cells. All 12 tests pass, and the flow values and
-augmentation counts match the notebook's recorded output.
+augmentation counts match the notebook's recorded output. The notebook's saved timings come from an earlier run on Google Colab.
 
-> **To check:** the notebook's saved medians differ from Table 7.3 in the report, so they come from different
-> runs. The flow values are the same. Add the `raw_results.csv` behind the reported table, or update the table.
+## Timing experiment (Section 7.7)
+
+Median of 5 runs, in milliseconds, with capacities from 1 to 20:
+
+| Accounts / links | A: Greedy | B: Edmonds–Karp | Greedy flow, % of maximum |
+|---|---:|---:|---:|
+| 250 / 1,039 | 5.2 | 3.7 | 53.1 |
+| 1,000 / 4,189 | 37.7 | 85.4 | 43.3 |
+| 4,000 / 16,788 | 399.7 | 1,291.4 | 41.5 |
+
+The raw file also covers Ford–Fulkerson with DFS, and three capacity ranges.
